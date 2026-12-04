@@ -1,2 +1,2 @@
 # Wallet-Lite-System-Testing
-ystem Testing Project for Wallet-Lite API
+System Testing Project for Wallet-Lite API
