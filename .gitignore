@@ -1,0 +1,6 @@
+.env
+.env.*
+*.postman_environment.json
+secrets/
+private/
+.DS_Store
